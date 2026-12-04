@@ -18,6 +18,10 @@ RUN npm install --omit=dev
 # Copiamos solo la carpeta dist del builder
 COPY --from=builder /app/dist ./dist
 
-# Exponemos el puerto
+# El .env está en .gitignore y NO llega al contenedor,
+# así que el puerto se define aquí explícitamente.
+ENV NODE_ENV=production
+ENV PORT=3001
+
 EXPOSE 3001
 CMD ["node", "dist/index.js"]

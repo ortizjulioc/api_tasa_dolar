@@ -123,8 +123,9 @@ app.get("/api/dolar", async (req: Request, res: Response) => {
   }
 });
 
-const PORT = process.env.PORT;
-console.log(PORT);
-app.listen(PORT, () =>
-  console.log(`API corriendo en http://localhost:${PORT}`),
+const PORT = Number(process.env.PORT) || 3001;
+
+// Escuchar en 0.0.0.0 para que Traefik/Dokploy pueda alcanzar el contenedor
+app.listen(PORT, "0.0.0.0", () =>
+  console.log(`API corriendo en http://0.0.0.0:${PORT}`),
 );

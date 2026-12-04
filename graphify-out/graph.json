@@ -1,43 +1,7 @@
 {
   "directed": false,
   "multigraph": false,
-  "graph": {
-    "hyperedges": [
-      {
-        "id": "ctemptasa_avg_dollar_rate_flow",
-        "label": "Bank rate offers aggregated into the general average dollar FinancialProduct",
-        "nodes": [
-          "ctemptasa_financialproduct_schema",
-          "ctemptasa_promedio_general",
-          "ctemptasa_banreservas",
-          "ctemptasa_banco_popular",
-          "ctemptasa_banco_bhd",
-          "ctemptasa_cambio_extranjero",
-          "ctemptasa_asociacion_romana",
-          "ctemptasa_taveras",
-          "ctemptasa_rm",
-          "ctemptasa_moneycorps",
-          "ctemptasa_panora_exchange",
-          "ctemptasa_gamelin",
-          "ctemptasa_motor_credito",
-          "ctemptasa_sct",
-          "ctemptasa_asociacion_cibao",
-          "ctemptasa_banco_lafise",
-          "ctemptasa_bonanza_banco",
-          "ctemptasa_banco_union",
-          "ctemptasa_banesco",
-          "ctemptasa_banco_caribe",
-          "ctemptasa_asociacion_la_nacional",
-          "ctemptasa_abonap",
-          "ctemptasa_asociacion_peravia"
-        ],
-        "relation": "participate_in",
-        "confidence": "EXTRACTED",
-        "confidence_score": 1.0,
-        "source_file": "Ctemptasa.html"
-      }
-    ]
-  },
+  "graph": {},
   "nodes": [
     {
       "label": "package.json",
@@ -47,6 +11,7 @@
       "_origin": "ast",
       "id": "package",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "package.json"
     },
     {
@@ -57,6 +22,7 @@
       "_origin": "ast",
       "id": "package_name",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "name"
     },
     {
@@ -67,6 +33,7 @@
       "_origin": "ast",
       "id": "package_version",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "version"
     },
     {
@@ -77,6 +44,7 @@
       "_origin": "ast",
       "id": "package_description",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "description"
     },
     {
@@ -87,6 +55,7 @@
       "_origin": "ast",
       "id": "package_license",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "license"
     },
     {
@@ -97,6 +66,7 @@
       "_origin": "ast",
       "id": "package_author",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "author"
     },
     {
@@ -107,6 +77,7 @@
       "_origin": "ast",
       "id": "package_type",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "type"
     },
     {
@@ -117,6 +88,7 @@
       "_origin": "ast",
       "id": "package_main",
       "community": 2,
+      "community_name": "package.json",
       "norm_label": "main"
     },
     {
@@ -126,7 +98,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "package_scripts",
-      "community": 2,
+      "community": 0,
+      "community_name": "scripts",
       "norm_label": "scripts"
     },
     {
@@ -136,7 +109,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "package_scripts_build",
-      "community": 2,
+      "community": 0,
+      "community_name": "scripts",
       "norm_label": "build"
     },
     {
@@ -146,7 +120,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "package_scripts_start",
-      "community": 2,
+      "community": 0,
+      "community_name": "scripts",
       "norm_label": "start"
     },
     {
@@ -156,7 +131,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "package_scripts_dev",
-      "community": 2,
+      "community": 0,
+      "community_name": "scripts",
       "norm_label": "dev"
     },
     {
@@ -167,6 +143,7 @@
       "_origin": "ast",
       "id": "package_dependencies",
       "community": 1,
+      "community_name": "dependencies",
       "norm_label": "dependencies"
     },
     {
@@ -176,7 +153,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "package_dependencies_axios",
-      "community": 1,
+      "community": 6,
+      "community_name": "axios",
       "norm_label": "axios"
     },
     {
@@ -186,7 +164,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "axios",
-      "community": 1,
+      "community": 6,
+      "community_name": "axios",
       "norm_label": "axios"
     },
     {
@@ -196,7 +175,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "package_dependencies_cheerio",
-      "community": 1,
+      "community": 7,
+      "community_name": "cheerio",
       "norm_label": "cheerio"
     },
     {
@@ -206,7 +186,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "cheerio",
-      "community": 1,
+      "community": 7,
+      "community_name": "cheerio",
       "norm_label": "cheerio"
     },
     {
@@ -216,7 +197,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "package_dependencies_cors",
-      "community": 1,
+      "community": 8,
+      "community_name": "cors",
       "norm_label": "cors"
     },
     {
@@ -226,7 +208,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "cors",
-      "community": 1,
+      "community": 8,
+      "community_name": "cors",
       "norm_label": "cors"
     },
     {
@@ -236,7 +219,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "package_dependencies_dotenv",
-      "community": 1,
+      "community": 9,
+      "community_name": "dotenv",
       "norm_label": "dotenv"
     },
     {
@@ -246,7 +230,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "dotenv",
-      "community": 1,
+      "community": 9,
+      "community_name": "dotenv",
       "norm_label": "dotenv"
     },
     {
@@ -257,6 +242,7 @@
       "_origin": "ast",
       "id": "package_dependencies_express",
       "community": 1,
+      "community_name": "dependencies",
       "norm_label": "express"
     },
     {
@@ -267,6 +253,7 @@
       "_origin": "ast",
       "id": "express",
       "community": 1,
+      "community_name": "dependencies",
       "norm_label": "express"
     },
     {
@@ -276,7 +263,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "package_dependencies_express_rate_limit",
-      "community": 1,
+      "community": 10,
+      "community_name": "express-rate-limit",
       "norm_label": "express-rate-limit"
     },
     {
@@ -286,7 +274,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "express_rate_limit",
-      "community": 1,
+      "community": 10,
+      "community_name": "express-rate-limit",
       "norm_label": "express-rate-limit"
     },
     {
@@ -296,7 +285,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "package_dependencies_ts_node",
-      "community": 1,
+      "community": 11,
+      "community_name": "ts-node",
       "norm_label": "ts-node"
     },
     {
@@ -306,7 +296,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "ts_node",
-      "community": 1,
+      "community": 11,
+      "community_name": "ts-node",
       "norm_label": "ts-node"
     },
     {
@@ -317,6 +308,7 @@
       "_origin": "ast",
       "id": "package_devdependencies",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "devdependencies"
     },
     {
@@ -327,6 +319,7 @@
       "_origin": "ast",
       "id": "package_devdependencies_types_cors",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "@types/cors"
     },
     {
@@ -337,6 +330,7 @@
       "_origin": "ast",
       "id": "types_cors",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "@types/cors"
     },
     {
@@ -347,6 +341,7 @@
       "_origin": "ast",
       "id": "package_devdependencies_types_express",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "@types/express"
     },
     {
@@ -357,6 +352,7 @@
       "_origin": "ast",
       "id": "types_express",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "@types/express"
     },
     {
@@ -367,6 +363,7 @@
       "_origin": "ast",
       "id": "package_devdependencies_types_node",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "@types/node"
     },
     {
@@ -377,6 +374,7 @@
       "_origin": "ast",
       "id": "types_node",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "@types/node"
     },
     {
@@ -387,6 +385,7 @@
       "_origin": "ast",
       "id": "package_devdependencies_tsx",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "tsx"
     },
     {
@@ -397,6 +396,7 @@
       "_origin": "ast",
       "id": "tsx",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "tsx"
     },
     {
@@ -407,6 +407,7 @@
       "_origin": "ast",
       "id": "package_devdependencies_typescript",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "typescript"
     },
     {
@@ -417,6 +418,7 @@
       "_origin": "ast",
       "id": "typescript",
       "community": 4,
+      "community_name": "devDependencies",
       "norm_label": "typescript"
     },
     {
@@ -427,6 +429,7 @@
       "_origin": "ast",
       "id": "src_index",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "index.ts"
     },
     {
@@ -437,6 +440,7 @@
       "_origin": "ast",
       "id": "src_index_app",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "app"
     },
     {
@@ -447,6 +451,7 @@
       "_origin": "ast",
       "id": "src_index_limiter",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "limiter"
     },
     {
@@ -457,6 +462,7 @@
       "_origin": "ast",
       "id": "src_scraper",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "scraper.ts"
     },
     {
@@ -467,6 +473,7 @@
       "_origin": "ast",
       "id": "src_scraper_bankdata",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "bankdata"
     },
     {
@@ -477,6 +484,7 @@
       "_origin": "ast",
       "id": "src_scraper_dolardata",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "dolardata"
     },
     {
@@ -487,6 +495,7 @@
       "_origin": "ast",
       "id": "src_scraper_rawentry",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "rawentry"
     },
     {
@@ -497,6 +506,7 @@
       "_origin": "ast",
       "id": "src_scraper_fetchdolardata",
       "community": 5,
+      "community_name": "scraper.ts",
       "norm_label": "fetchdolardata()"
     },
     {
@@ -507,6 +517,7 @@
       "_origin": "ast",
       "id": "tsconfig",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "tsconfig.json"
     },
     {
@@ -517,6 +528,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "compileroptions"
     },
     {
@@ -527,6 +539,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_target",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "target"
     },
     {
@@ -537,6 +550,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_module",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "module"
     },
     {
@@ -547,6 +561,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_moduleresolution",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "moduleresolution"
     },
     {
@@ -557,6 +572,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_outdir",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "outdir"
     },
     {
@@ -567,6 +583,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_rootdir",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "rootdir"
     },
     {
@@ -577,6 +594,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_esmoduleinterop",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "esmoduleinterop"
     },
     {
@@ -587,6 +605,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_strict",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "strict"
     },
     {
@@ -597,6 +616,7 @@
       "_origin": "ast",
       "id": "tsconfig_compileroptions_skiplibcheck",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "skiplibcheck"
     },
     {
@@ -607,6 +627,7 @@
       "_origin": "ast",
       "id": "tsconfig_include",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "include"
     },
     {
@@ -617,358 +638,8 @@
       "_origin": "ast",
       "id": "ref_src",
       "community": 3,
+      "community_name": "compilerOptions",
       "norm_label": "src/**/*"
-    },
-    {
-      "label": "Tasa D\u00f3lar RD (tasadolar.yagua.site)",
-      "file_type": "document",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": "https://tasadolar.yagua.site",
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_tasa_dolar_rd",
-      "community": 6,
-      "norm_label": "tasa dolar rd (tasadolar.yagua.site)"
-    },
-    {
-      "label": "Promedio del D\u00f3lar en General (Compra 57.72 / Venta 59.86 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_promedio_general",
-      "community": 0,
-      "norm_label": "promedio del dolar en general (compra 57.72 / venta 59.86 dop)"
-    },
-    {
-      "label": "Promedio Banco Central (Compra 58.40 / Venta 59.25 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_promedio_banco_central",
-      "community": 0,
-      "norm_label": "promedio banco central (compra 58.40 / venta 59.25 dop)"
-    },
-    {
-      "label": "Calculadora R\u00e1pida (US$ to RD$ converter)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_calculadora_rapida",
-      "community": 0,
-      "norm_label": "calculadora rapida (us$ to rd$ converter)"
-    },
-    {
-      "label": "schema.org FinancialProduct (JSON-LD)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": "https://schema.org",
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_financialproduct_schema",
-      "community": 6,
-      "norm_label": "schema.org financialproduct (json-ld)"
-    },
-    {
-      "label": "Infodolar.com.do (external logo/image source)",
-      "file_type": "document",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": "https://www.infodolar.com.do",
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_infodolar",
-      "community": 6,
-      "norm_label": "infodolar.com.do (external logo/image source)"
-    },
-    {
-      "label": "Banreservas (Compra 57.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banreservas",
-      "community": 0,
-      "norm_label": "banreservas (compra 57.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Banco Popular (Compra 56.25 / Venta 60.50 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banco_popular",
-      "community": 0,
-      "norm_label": "banco popular (compra 56.25 / venta 60.50 dop)"
-    },
-    {
-      "label": "Banco BHD (Compra 56.60 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banco_bhd",
-      "community": 0,
-      "norm_label": "banco bhd (compra 56.60 / venta 60.00 dop)"
-    },
-    {
-      "label": "Cambio Extranjero (Compra 58.45 / Venta 0.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_cambio_extranjero",
-      "community": 0,
-      "norm_label": "cambio extranjero (compra 58.45 / venta 0.00 dop)"
-    },
-    {
-      "label": "Asociaci\u00f3n Romana (Compra 57.75 / Venta 0.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_asociacion_romana",
-      "community": 0,
-      "norm_label": "asociacion romana (compra 57.75 / venta 0.00 dop)"
-    },
-    {
-      "label": "Taveras (Compra 58.20 / Venta 59.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_taveras",
-      "community": 0,
-      "norm_label": "taveras (compra 58.20 / venta 59.00 dop)"
-    },
-    {
-      "label": "RM (Compra 58.70 / Venta 59.30 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_rm",
-      "community": 0,
-      "norm_label": "rm (compra 58.70 / venta 59.30 dop)"
-    },
-    {
-      "label": "Moneycorps (Compra 58.75 / Venta 59.50 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_moneycorps",
-      "community": 0,
-      "norm_label": "moneycorps (compra 58.75 / venta 59.50 dop)"
-    },
-    {
-      "label": "Panora Exchange (Compra 58.80 / Venta 59.50 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_panora_exchange",
-      "community": 0,
-      "norm_label": "panora exchange (compra 58.80 / venta 59.50 dop)"
-    },
-    {
-      "label": "Gamelin (Compra 58.80 / Venta 59.50 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_gamelin",
-      "community": 0,
-      "norm_label": "gamelin (compra 58.80 / venta 59.50 dop)"
-    },
-    {
-      "label": "Motor Cr\u00e9dito (Compra 58.25 / Venta 59.90 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_motor_credito",
-      "community": 0,
-      "norm_label": "motor credito (compra 58.25 / venta 59.90 dop)"
-    },
-    {
-      "label": "SCT (Compra 58.60 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_sct",
-      "community": 0,
-      "norm_label": "sct (compra 58.60 / venta 60.00 dop)"
-    },
-    {
-      "label": "Asociaci\u00f3n Cibao de Ahorros y Pr\u00e9stamos (Compra 57.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_asociacion_cibao",
-      "community": 0,
-      "norm_label": "asociacion cibao de ahorros y prestamos (compra 57.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Banco Lafise (Compra 56.50 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banco_lafise",
-      "community": 0,
-      "norm_label": "banco lafise (compra 56.50 / venta 60.00 dop)"
-    },
-    {
-      "label": "Bonanza Banco (Compra 58.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_bonanza_banco",
-      "community": 0,
-      "norm_label": "bonanza banco (compra 58.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Banco Uni\u00f3n (Compra 58.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banco_union",
-      "community": 0,
-      "norm_label": "banco union (compra 58.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Banesco (Compra 57.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banesco",
-      "community": 0,
-      "norm_label": "banesco (compra 57.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Banco Caribe (Compra 58.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_banco_caribe",
-      "community": 0,
-      "norm_label": "banco caribe (compra 58.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Asociaci\u00f3n La Nacional de Ahorros y Pr\u00e9stamos (Compra 57.00 / Venta 60.00 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_asociacion_la_nacional",
-      "community": 0,
-      "norm_label": "asociacion la nacional de ahorros y prestamos (compra 57.00 / venta 60.00 dop)"
-    },
-    {
-      "label": "Abonap (Compra 56.89 / Venta 60.11 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_abonap",
-      "community": 0,
-      "norm_label": "abonap (compra 56.89 / venta 60.11 dop)"
-    },
-    {
-      "label": "Asociaci\u00f3n Peravia de Ahorros y Pr\u00e9stamos (Compra 56.85 / Venta 60.50 DOP)",
-      "file_type": "concept",
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "ctemptasa_asociacion_peravia",
-      "community": 0,
-      "norm_label": "asociacion peravia de ahorros y prestamos (compra 56.85 / venta 60.50 dop)"
     }
   ],
   "links": [
@@ -978,9 +649,10 @@
       "source_file": "package.json",
       "source_location": "L6",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_author",
-      "confidence_score": 1.0
+      "target": "package_author"
     },
     {
       "relation": "contains",
@@ -988,9 +660,10 @@
       "source_file": "package.json",
       "source_location": "L14",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_dependencies",
-      "confidence_score": 1.0
+      "target": "package_dependencies"
     },
     {
       "relation": "contains",
@@ -998,9 +671,10 @@
       "source_file": "package.json",
       "source_location": "L4",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_description",
-      "confidence_score": 1.0
+      "target": "package_description"
     },
     {
       "relation": "contains",
@@ -1008,9 +682,10 @@
       "source_file": "package.json",
       "source_location": "L23",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_devdependencies",
-      "confidence_score": 1.0
+      "target": "package_devdependencies"
     },
     {
       "relation": "contains",
@@ -1018,9 +693,10 @@
       "source_file": "package.json",
       "source_location": "L5",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_license",
-      "confidence_score": 1.0
+      "target": "package_license"
     },
     {
       "relation": "contains",
@@ -1028,9 +704,10 @@
       "source_file": "package.json",
       "source_location": "L8",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_main",
-      "confidence_score": 1.0
+      "target": "package_main"
     },
     {
       "relation": "contains",
@@ -1038,9 +715,10 @@
       "source_file": "package.json",
       "source_location": "L2",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_name",
-      "confidence_score": 1.0
+      "target": "package_name"
     },
     {
       "relation": "contains",
@@ -1048,9 +726,10 @@
       "source_file": "package.json",
       "source_location": "L9",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_scripts",
-      "confidence_score": 1.0
+      "target": "package_scripts"
     },
     {
       "relation": "contains",
@@ -1058,9 +737,10 @@
       "source_file": "package.json",
       "source_location": "L7",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_type",
-      "confidence_score": 1.0
+      "target": "package_type"
     },
     {
       "relation": "contains",
@@ -1068,9 +748,10 @@
       "source_file": "package.json",
       "source_location": "L3",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_version",
-      "confidence_score": 1.0
+      "target": "package_version"
     },
     {
       "relation": "contains",
@@ -1078,9 +759,10 @@
       "source_file": "package.json",
       "source_location": "L10",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_build",
-      "confidence_score": 1.0
+      "target": "package_scripts_build"
     },
     {
       "relation": "contains",
@@ -1088,9 +770,10 @@
       "source_file": "package.json",
       "source_location": "L12",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_dev",
-      "confidence_score": 1.0
+      "target": "package_scripts_dev"
     },
     {
       "relation": "contains",
@@ -1098,9 +781,10 @@
       "source_file": "package.json",
       "source_location": "L11",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_start",
-      "confidence_score": 1.0
+      "target": "package_scripts_start"
     },
     {
       "relation": "contains",
@@ -1108,9 +792,10 @@
       "source_file": "package.json",
       "source_location": "L15",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_axios",
-      "confidence_score": 1.0
+      "target": "package_dependencies_axios"
     },
     {
       "relation": "contains",
@@ -1118,9 +803,10 @@
       "source_file": "package.json",
       "source_location": "L16",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_cheerio",
-      "confidence_score": 1.0
+      "target": "package_dependencies_cheerio"
     },
     {
       "relation": "contains",
@@ -1128,9 +814,10 @@
       "source_file": "package.json",
       "source_location": "L17",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_cors",
-      "confidence_score": 1.0
+      "target": "package_dependencies_cors"
     },
     {
       "relation": "contains",
@@ -1138,9 +825,10 @@
       "source_file": "package.json",
       "source_location": "L18",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_dotenv",
-      "confidence_score": 1.0
+      "target": "package_dependencies_dotenv"
     },
     {
       "relation": "contains",
@@ -1148,9 +836,10 @@
       "source_file": "package.json",
       "source_location": "L19",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_express",
-      "confidence_score": 1.0
+      "target": "package_dependencies_express"
     },
     {
       "relation": "contains",
@@ -1158,9 +847,10 @@
       "source_file": "package.json",
       "source_location": "L20",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_express_rate_limit",
-      "confidence_score": 1.0
+      "target": "package_dependencies_express_rate_limit"
     },
     {
       "relation": "contains",
@@ -1168,9 +858,10 @@
       "source_file": "package.json",
       "source_location": "L21",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_ts_node",
-      "confidence_score": 1.0
+      "target": "package_dependencies_ts_node"
     },
     {
       "relation": "imports",
@@ -1179,9 +870,10 @@
       "source_location": "L15",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_axios",
-      "target": "axios",
-      "confidence_score": 1.0
+      "target": "axios"
     },
     {
       "relation": "imports",
@@ -1190,9 +882,10 @@
       "source_location": "L16",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_cheerio",
-      "target": "cheerio",
-      "confidence_score": 1.0
+      "target": "cheerio"
     },
     {
       "relation": "imports",
@@ -1201,9 +894,10 @@
       "source_location": "L17",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_cors",
-      "target": "cors",
-      "confidence_score": 1.0
+      "target": "cors"
     },
     {
       "relation": "imports",
@@ -1212,9 +906,10 @@
       "source_location": "L18",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_dotenv",
-      "target": "dotenv",
-      "confidence_score": 1.0
+      "target": "dotenv"
     },
     {
       "relation": "imports",
@@ -1223,9 +918,10 @@
       "source_location": "L19",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_express",
-      "target": "express",
-      "confidence_score": 1.0
+      "target": "express"
     },
     {
       "relation": "imports",
@@ -1234,9 +930,10 @@
       "source_location": "L20",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_express_rate_limit",
-      "target": "express_rate_limit",
-      "confidence_score": 1.0
+      "target": "express_rate_limit"
     },
     {
       "relation": "imports",
@@ -1245,9 +942,10 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_ts_node",
-      "target": "ts_node",
-      "confidence_score": 1.0
+      "target": "ts_node"
     },
     {
       "relation": "contains",
@@ -1255,9 +953,10 @@
       "source_file": "package.json",
       "source_location": "L27",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_tsx",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_tsx"
     },
     {
       "relation": "contains",
@@ -1265,9 +964,10 @@
       "source_file": "package.json",
       "source_location": "L24",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_cors",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_cors"
     },
     {
       "relation": "contains",
@@ -1275,9 +975,10 @@
       "source_file": "package.json",
       "source_location": "L25",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_express",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_express"
     },
     {
       "relation": "contains",
@@ -1285,9 +986,10 @@
       "source_file": "package.json",
       "source_location": "L26",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_node",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_node"
     },
     {
       "relation": "contains",
@@ -1295,9 +997,10 @@
       "source_file": "package.json",
       "source_location": "L28",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_typescript",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_typescript"
     },
     {
       "relation": "imports",
@@ -1306,9 +1009,10 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_types_cors",
-      "target": "types_cors",
-      "confidence_score": 1.0
+      "target": "types_cors"
     },
     {
       "relation": "imports",
@@ -1317,9 +1021,10 @@
       "source_location": "L25",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_types_express",
-      "target": "types_express",
-      "confidence_score": 1.0
+      "target": "types_express"
     },
     {
       "relation": "imports",
@@ -1328,9 +1033,10 @@
       "source_location": "L26",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_types_node",
-      "target": "types_node",
-      "confidence_score": 1.0
+      "target": "types_node"
     },
     {
       "relation": "imports",
@@ -1339,9 +1045,10 @@
       "source_location": "L27",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_tsx",
-      "target": "tsx",
-      "confidence_score": 1.0
+      "target": "tsx"
     },
     {
       "relation": "imports",
@@ -1350,9 +1057,10 @@
       "source_location": "L28",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_typescript",
-      "target": "typescript",
-      "confidence_score": 1.0
+      "target": "typescript"
     },
     {
       "relation": "contains",
@@ -1360,9 +1068,10 @@
       "source_file": "src/index.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_index",
-      "target": "src_index_app",
-      "confidence_score": 1.0
+      "target": "src_index_app"
     },
     {
       "relation": "contains",
@@ -1370,9 +1079,10 @@
       "source_file": "src/index.ts",
       "source_location": "L16",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_index",
-      "target": "src_index_limiter",
-      "confidence_score": 1.0
+      "target": "src_index_limiter"
     },
     {
       "relation": "imports_from",
@@ -1381,9 +1091,10 @@
       "source_file": "src/index.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_index",
-      "target": "src_scraper",
-      "confidence_score": 1.0
+      "target": "src_scraper"
     },
     {
       "relation": "imports",
@@ -1392,9 +1103,10 @@
       "source_file": "src/index.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_index",
-      "target": "src_scraper_fetchdolardata",
-      "confidence_score": 1.0
+      "target": "src_scraper_fetchdolardata"
     },
     {
       "relation": "contains",
@@ -1402,9 +1114,10 @@
       "source_file": "src/scraper.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_scraper",
-      "target": "src_scraper_bankdata",
-      "confidence_score": 1.0
+      "target": "src_scraper_bankdata"
     },
     {
       "relation": "contains",
@@ -1412,9 +1125,10 @@
       "source_file": "src/scraper.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_scraper",
-      "target": "src_scraper_dolardata",
-      "confidence_score": 1.0
+      "target": "src_scraper_dolardata"
     },
     {
       "relation": "contains",
@@ -1422,9 +1136,10 @@
       "source_file": "src/scraper.ts",
       "source_location": "L26",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_scraper",
-      "target": "src_scraper_fetchdolardata",
-      "confidence_score": 1.0
+      "target": "src_scraper_fetchdolardata"
     },
     {
       "relation": "contains",
@@ -1432,9 +1147,10 @@
       "source_file": "src/scraper.ts",
       "source_location": "L16",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_scraper",
-      "target": "src_scraper_rawentry",
-      "confidence_score": 1.0
+      "target": "src_scraper_rawentry"
     },
     {
       "relation": "contains",
@@ -1442,9 +1158,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L2",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_compileroptions",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions"
     },
     {
       "relation": "contains",
@@ -1452,9 +1169,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L12",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_include",
-      "confidence_score": 1.0
+      "target": "tsconfig_include"
     },
     {
       "relation": "contains",
@@ -1462,9 +1180,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L8",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_esmoduleinterop",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_esmoduleinterop"
     },
     {
       "relation": "contains",
@@ -1472,9 +1191,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L4",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_module",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_module"
     },
     {
       "relation": "contains",
@@ -1482,9 +1202,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_moduleresolution",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_moduleresolution"
     },
     {
       "relation": "contains",
@@ -1492,9 +1213,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L6",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_outdir",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_outdir"
     },
     {
       "relation": "contains",
@@ -1502,9 +1224,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L7",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_rootdir",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_rootdir"
     },
     {
       "relation": "contains",
@@ -1512,9 +1235,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L10",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_skiplibcheck",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_skiplibcheck"
     },
     {
       "relation": "contains",
@@ -1522,9 +1246,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L9",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_strict",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_strict"
     },
     {
       "relation": "contains",
@@ -1532,9 +1257,10 @@
       "source_file": "tsconfig.json",
       "source_location": "L3",
       "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_target",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_target"
     },
     {
       "relation": "extends",
@@ -1543,295 +1269,12 @@
       "source_location": "L12",
       "weight": 1.0,
       "context": "import",
+      "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_include",
-      "target": "ref_src",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_tasa_dolar_rd",
-      "target": "ctemptasa_financialproduct_schema"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_tasa_dolar_rd",
-      "target": "ctemptasa_infodolar"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_abonap",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_asociacion_cibao",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_asociacion_la_nacional",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_asociacion_peravia",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_asociacion_romana",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banco_bhd",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banco_caribe",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banco_lafise",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banco_popular",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banco_union",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banesco",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_banreservas",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_bonanza_banco",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_calculadora_rapida",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_cambio_extranjero",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_gamelin",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_moneycorps",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_motor_credito",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_panora_exchange",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "semantically_similar_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_promedio_banco_central",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_rm",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_sct",
-      "target": "ctemptasa_promedio_general"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "ctemptasa_taveras",
-      "target": "ctemptasa_promedio_general"
+      "target": "ref_src"
     }
   ],
-  "hyperedges": [
-    {
-      "id": "ctemptasa_avg_dollar_rate_flow",
-      "label": "Bank rate offers aggregated into the general average dollar FinancialProduct",
-      "nodes": [
-        "ctemptasa_financialproduct_schema",
-        "ctemptasa_promedio_general",
-        "ctemptasa_banreservas",
-        "ctemptasa_banco_popular",
-        "ctemptasa_banco_bhd",
-        "ctemptasa_cambio_extranjero",
-        "ctemptasa_asociacion_romana",
-        "ctemptasa_taveras",
-        "ctemptasa_rm",
-        "ctemptasa_moneycorps",
-        "ctemptasa_panora_exchange",
-        "ctemptasa_gamelin",
-        "ctemptasa_motor_credito",
-        "ctemptasa_sct",
-        "ctemptasa_asociacion_cibao",
-        "ctemptasa_banco_lafise",
-        "ctemptasa_bonanza_banco",
-        "ctemptasa_banco_union",
-        "ctemptasa_banesco",
-        "ctemptasa_banco_caribe",
-        "ctemptasa_asociacion_la_nacional",
-        "ctemptasa_abonap",
-        "ctemptasa_asociacion_peravia"
-      ],
-      "relation": "participate_in",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "Ctemptasa.html"
-    }
-  ],
-  "built_at_commit": "6930e482297639fd003324f4a632a3afd8cc63d2"
+  "hyperedges": [],
+  "built_at_commit": "9404f5cc9fe1556b7a8fd7ae3e89bc9ce4de8149"
 }

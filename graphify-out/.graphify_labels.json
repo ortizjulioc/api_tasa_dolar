@@ -1,1 +1,14 @@
-{"0": "Bank Exchange Rate Listings", "1": "Runtime Dependencies", "2": "Package Metadata", "3": "TypeScript Config", "4": "Dev Dependencies & Types", "5": "Scraper & API Core", "6": "Tasa Dólar Site Source"}
+{
+  "0": "scripts",
+  "1": "dependencies",
+  "2": "package.json",
+  "3": "compilerOptions",
+  "4": "devDependencies",
+  "5": "scraper.ts",
+  "6": "axios",
+  "7": "cheerio",
+  "8": "cors",
+  "9": "dotenv",
+  "10": "express-rate-limit",
+  "11": "ts-node"
+}
